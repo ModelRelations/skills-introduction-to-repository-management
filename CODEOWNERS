@@ -1,0 +1,7 @@
+# Core functionality - changes here should be rare!
+/src/app.py                   @ModelRelations
+/src/backend/database.py      @ModelRelations
+/src/backend/routers/auth.py  @ModelRelations
+
+# The frontend will need refactored soon to be more object oriented.
+/src/static/   @ModelRelations
